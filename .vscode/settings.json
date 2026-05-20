@@ -1,4 +1,5 @@
 {
     "snyk.advanced.organization": "e06ae139-1f39-4907-a071-c5a91ca003e3",
-    "snyk.advanced.autoSelectOrganization": true
+    "snyk.advanced.autoSelectOrganization": true,
+    "java.configuration.updateBuildConfiguration": "interactive"
 }
